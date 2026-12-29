@@ -1,4 +1,4 @@
-# LinuxEntraOutlookCalendarMCP
+# Linux Entra Outlook Calendar MCP
 
 Zero-dependency **Model Context Protocol (MCP)** server for **Microsoft 365 / Outlook Calendar** on Linux, powered by the local **Microsoft Identity Broker** (`com.microsoft.identity.broker1`) over D-Bus.
 
